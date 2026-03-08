@@ -9,7 +9,6 @@ It also has an admin interface to allow the addition and deletion of games form 
 - HTML
 - CSS
 - JavaScript
-- Vercel
 - GitHub
 
 
